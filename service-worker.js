@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "thi-dua-quyet-thang-v1";
+const CACHE_NAME = "Phanmemchamthidua_Trungdoan209_Sudoan312";
 
 const FILES_TO_CACHE = [
   "./",
